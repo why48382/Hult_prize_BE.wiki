@@ -1,3 +1,5 @@
+<img width="572" height="742" alt="스크린샷 2026-05-28 010140" src="https://github.com/user-attachments/assets/092038b1-685c-47df-a559-3938c29ce529" />
+
 ## STT 서비스 개선 (Whisper → GCP Speech-to-Text)
 
 기존 로컬 Whisper 모델 기반 STT에서 GCP Speech-to-Text API로 전환하여 응답시간과 정확도를 동시에 개선했습니다.
