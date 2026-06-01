@@ -1,7 +1,3 @@
-(아키텍처이미지 추가하기)
-
-<img width="572" height="742" alt="image" src="https://github.com/user-attachments/assets/df5e768c-0586-4f3c-b2a3-e25b3ffaddbb" />
-
 ## STT 서비스 개선 (Whisper → GCP Speech-to-Text)
 
 기존 로컬 Whisper 모델 기반 STT에서 GCP Speech-to-Text API로 전환하여 응답시간과 정확도를 동시에 개선했습니다.
